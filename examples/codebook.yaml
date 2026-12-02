@@ -6,7 +6,7 @@
 # state is assigned. Both Cogent entities share letter C; they are told apart
 # by state and EIN last four, so C alone is not unique.
 icx:
-  version: 1.2.0
+  version: 1.3.0
   companies:
     - short: IN
       full: I-MD-XXXX
@@ -77,6 +77,51 @@ icx:
     - {code: rs.eval, name: tool and model evaluations}
     - {code: dt.kpi, name: KPIs}
     - {code: dt.dash, name: dashboards}
+    # added 1.3.0 (2026-12-02): generic codes from the reference deployment; vendor- and deployment-specific codes stay private
+    - {code: org.lane, name: agent lanes and ownership}
+    - {code: org.gate, name: approval gates and holds}
+    - {code: org.onb, name: agent onboarding}
+    - {code: org.mem, name: fleet memory and vault}
+    - {code: org.model, name: model routing}
+    - {code: pr.voice.score, name: call scoring and urgency}
+    - {code: pr.voice.recov, name: cutoff and voicemail recovery}
+    - {code: pr.seo, name: SEO}
+    - {code: pr.ads, name: paid ads}
+    - {code: pr.crm, name: CRM build and pipelines}
+    - {code: pr.rpt, name: client reports and dashboards}
+    - {code: pr.video, name: video production}
+    - {code: sys.vps, name: virtual servers}
+    - {code: sys.mail, name: email sending}
+    - {code: sys.health, name: service and unit health}
+    - {code: sys.net, name: networking}
+    - {code: sys.net.egress, name: outbound egress}
+    - {code: sys.net.proxy, name: egress proxy}
+    - {code: sys.net.allow, name: network allowlists}
+    - {code: sys.net.dns, name: DNS}
+    - {code: sys.sec, name: security}
+    - {code: sys.sec.review, name: security review}
+    - {code: ops.onb, name: client onboarding}
+    - {code: ops.comms, name: client communication}
+    - {code: ops.perm, name: permissions and access}
+    - {code: ops.cred, name: credentials and secrets}
+    - {code: ops.cred.scope, name: scoped credentials}
+    - {code: ops.hyg, name: hygiene sweeps}
+    - {code: ops.queue, name: work queues}
+    - {code: ops.seq, name: step sequencing}
+    - {code: ops.change, name: change control}
+    - {code: ops.audit, name: audits}
+    - {code: ops.bundle, name: release bundles}
+    - {code: ops.mfst, name: manifests}
+    - {code: ops.tool, name: internal tooling}
+    - {code: ops.diag, name: diagnosis and root cause}
+    - {code: ops.drift, name: drift between live and repo}
+    - {code: mk.offer, name: offers and positioning}
+    - {code: fin.ar, name: collections and receivables}
+    - {code: fin.price, name: pricing}
+    - {code: rs.comp, name: competitor intel}
+    - {code: dt.calls, name: call data}
+    - {code: dt.sync, name: data sync jobs}
+    - {code: x.inj, name: inbound injection attempt (ICOM Rule 16)}
   facets:
     - {code: cfg, name: config}
     - {code: err, name: incident or bug}
