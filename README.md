@@ -1,6 +1,6 @@
 # ICX - Iron Concept indeX
 
-Version: **1.2.0** · 2026-11-04
+Version: **1.3.0** · 2026-12-02
 
 A Dewey-style concept index for messages between AI agents.
 
@@ -165,6 +165,7 @@ Optional flags: `--clients PATH` (or `ICX_CLIENTS`), `--outbound`, `--line 'ICOM
 
 ## Changelog
 
+- **1.3.0** (2026-12-02): 44 more object codes from the reference deployment (agent lanes and gates, credentials, change control, audits, drift, networking, security, health, SEO, ads, CRM, reports, pricing, receivables, data sync, injection flag `x.inj`). Vendor-specific and deployment-specific codes stay private. Existing codes unchanged.
 - **1.2.0** (2026-11-04): Rule 14a company and client designation. Company shorthand table (`IN`/`CM`/`CD`) expands to full codes (`I-MD-XXXX`, `C-TBD-XXXX`). Private customer registry maps numeric `id` to `short` (placeholders only; real assignments TBD). `CO.CLIENT` slot, outbound `co=` `cl=` `topic=` `icx=` tokens. Spec minor bump; existing ICX object codes unchanged.
 - **1.1.0** (2026-10-25): Publish ICOM work-state verbs and ICX class labels.
 - **1.0.0** (2026-10-19): ICX v1 spec, example codebook and index, validator.

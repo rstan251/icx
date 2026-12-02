@@ -105,7 +105,7 @@ def _():
 @case("companies-short-and-full")
 def _():
     cb = V.load_yaml(CB)["icx"]
-    assert cb["version"] == "1.2.0"
+    assert cb["version"] == "1.3.0"
     by_short = {c["short"]: c for c in cb["companies"]}
     assert by_short["IN"]["full"] == "I-MD-XXXX"
     assert by_short["IN"]["name"] == "Iron Noodle LLC"
